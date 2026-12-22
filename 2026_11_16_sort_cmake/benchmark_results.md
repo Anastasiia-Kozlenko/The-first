@@ -1,0 +1,36 @@
+| Algorithm | Array size | Time (ms) |
+|---|---:|---:|
+| bubble_sort_classic | 10000 | 98.198 |
+| bubble_sort_no_swaped_opt | 10000 | 72.650 |
+| bubble_sort_last_swap_opt | 10000 | 66.817 |
+| shaker_sort | 10000 | 64.653 |
+| shaker_sort_right_opt | 10000 | 53.705 |
+| odd_even_sort | 10000 | 64.822 |
+| comb_sort | 10000 | 0.822 |
+| selection_sort | 10000 | 38.695 |
+| insertion_sort | 10000 | 27.789 |
+| insertion_sort_binary | 10000 | 17.699 |
+| shell_sort | 10000 | 1.100 |
+| quick_sort | 10000 | 0.670 |
+| merge_sort | 10000 | 0.866 |
+| heap_sort | 10000 | 1.126 |
+| introsort | 10000 | 0.547 |
+| msd_sort | 10000 | 1.197 |
+| lsd_sort | 10000 | 0.591 |
+| bubble_sort_classic | 100000 | 8142.496 |
+| bubble_sort_no_swaped_opt | 100000 | 8644.337 |
+| bubble_sort_last_swap_opt | 100000 | 8309.082 |
+| shaker_sort | 100000 | 9863.750 |
+| shaker_sort_right_opt | 100000 | 6612.899 |
+| odd_even_sort | 100000 | 8180.137 |
+| comb_sort | 100000 | 11.050 |
+| selection_sort | 100000 | 4643.069 |
+| insertion_sort | 100000 | 3349.737 |
+| insertion_sort_binary | 100000 | 2073.858 |
+| shell_sort | 100000 | 16.384 |
+| quick_sort | 100000 | 8.640 |
+| merge_sort | 100000 | 12.169 |
+| heap_sort | 100000 | 15.847 |
+| introsort | 100000 | 7.164 |
+| msd_sort | 100000 | 13.312 |
+| lsd_sort | 100000 | 7.066 |
